@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "538890115905",
+    "project_id": "mmjjsms",
+    "storage_bucket": "mmjjsms.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538890115905:android:b0230f89ad0d95c7d51fc0",
+        "android_client_info": {
+          "package_name": "app.mmjjsms.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJkUD2CIZuY2pBP2KPAZSg7mnPFpDlT3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
